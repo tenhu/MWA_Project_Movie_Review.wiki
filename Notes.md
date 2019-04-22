@@ -10,3 +10,10 @@ details by this article https://itnext.io/angular-cli-proxy-configuration-4311ac
 to enable this proxy, 
 start angular by:   npm start    in angular folder (proxy already configured)
 start express service as normal:    nodemon app     in express folder
+
+
+***
+
+Now you can protect api router by insert jwt(grantedRoles) before it
+with grantedRoles is optional (all accessible by default)
+For app.use('/user', jwt(), userRouter);
